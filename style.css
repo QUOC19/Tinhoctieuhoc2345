@@ -1,0 +1,188 @@
+/* --- Cài đặt chung --- */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 20px;
+}
+
+/* --- Phần đầu trang (Header) --- */
+header {
+    background: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 3px solid #007bff;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+header h1 {
+    margin: 0;
+    color: #0056b3;
+    font-size: 2.5em;
+}
+
+header .subtitle {
+    margin: 5px 0 0;
+    color: #666;
+    font-style: italic;
+}
+
+/* --- Thanh điều hướng (Navigation) --- */
+nav {
+    background: #333;
+    color: #fff;
+    padding: 5px 0;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 25px;
+    display: block;
+    transition: background-color 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: #007bff;
+}
+
+/* --- Nội dung chính (Main) --- */
+main {
+    background: #ffffff;
+    padding: 30px;
+    margin-top: 20px;
+    border-radius: 8px;
+    min-height: 400px;
+}
+
+main h2 {
+    color: #0056b3;
+    border-bottom: 2px solid #f4f4f4;
+    padding-bottom: 10px;
+}
+
+/* --- Bảng biểu (Table) --- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.9em;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+table thead tr {
+    background-color: #007bff;
+    color: #ffffff;
+    text-align: left;
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid #dddddd;
+}
+
+table tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+table tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+table tbody tr:last-of-type {
+    border-bottom: 2px solid #007bff;
+}
+
+table tbody tr:hover {
+    background-color: #e0e0e0;
+}
+
+/* --- CSS cho trang "3 Bước nhảy vọt" --- */
+.jump-step {
+    margin-bottom: 40px;
+    padding: 25px;
+    border-left: 5px solid #007bff;
+    background-color: #f9f9f9;
+    border-radius: 0 8px 8px 0;
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.jump-step h3 {
+    margin-top: 0;
+    color: #0056b3;
+    font-size: 1.8em;
+}
+
+.jump-step h3 .step-number {
+    background-color: #007bff;
+    color: white;
+    border-radius: 50%;
+    padding: 5px 12px;
+    margin-right: 15px;
+}
+
+.comparison-table th {
+    background-color: #555 !important;
+}
+
+.comparison-table td:first-child {
+    font-weight: bold;
+    color: #0056b3;
+}
+
+/* --- CSS cho trang "Tài liệu tham khảo" - MỚI THÊM --- */
+.reference-list {
+    list-style: none;
+    padding: 0;
+}
+
+.reference-list li {
+    background: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-left: 5px solid #ccc;
+    transition: border-left-color 0.3s ease;
+}
+
+.reference-list li:hover {
+    border-left-color: #007bff;
+}
+
+.reference-list strong {
+    color: #0056b3;
+    display: block;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+
+/* --- Phần chân trang (Footer) --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.9em;
+}
